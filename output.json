@@ -28,7 +28,7 @@
     "parentDonationCount": 95507,
     "parentAmountRaised": 37521837.0,
     "matchFundsTotal": 50000.0,
-    "matchFundsRemaining": 24996.0,
+    "matchFundsRemaining": 24796.0,
     "locations": [
         {
             "regionCode": null,
@@ -46,7 +46,7 @@
     "id": "a05WS00000G7UeTYAV",
     "hidden": false,
     "endDate": "2026-12-08T12:00:00.000Z",
-    "donationCount": 490,
+    "donationCount": 494,
     "currencyCode": "GBP",
     "charity": {
         "website": "https://fullfact.org",
@@ -104,7 +104,7 @@
         "uri": "https://images-production.thebiggive.org.uk/0011r00002JgW7vAAF/CCampaign%20Banner/7cd8dafd-aaa3-4671-8185-186c559ec4a0.png",
         "alt_text": null
     },
-    "amountRaised": 50008.0,
+    "amountRaised": 50408.0,
     "amountPledged": 25000.0,
     "alternativeFundUse": "If the campaign target is not met we will continue to raise funds from other sources. These will be used to further the aims above. We are confident that all funds will be able to be spent to further these aims, even if specific activities are changed or adapted.\n\nAll activities are scalable, so any additional income will also be used to further these aims.",
     "aims": [
