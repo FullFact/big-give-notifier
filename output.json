@@ -24,9 +24,9 @@
     "pinPosition": null,
     "parentUsesSharedFunds": false,
     "parentRef": "christmas-challenge-2026",
-    "parentMatchFundsRemaining": 2766646.0,
-    "parentDonationCount": 160968,
-    "parentAmountRaised": 59622727.25,
+    "parentMatchFundsRemaining": 2656107.0,
+    "parentDonationCount": 161831,
+    "parentAmountRaised": 59893257.75,
     "matchFundsTotal": 50000.0,
     "matchFundsRemaining": 0.0,
     "locations": [
@@ -46,7 +46,7 @@
     "id": "a05WS00000G7UeTYAV",
     "hidden": false,
     "endDate": "2026-12-08T12:00:00.000Z",
-    "donationCount": 838,
+    "donationCount": 839,
     "currencyCode": "GBP",
     "charity": {
         "website": "https://fullfact.org",
@@ -104,7 +104,7 @@
         "uri": "https://images-production.thebiggive.org.uk/0011r00002JgW7vAAF/CCampaign%20Banner/cac0fa99-6381-4010-a69b-025525088c53.png",
         "alt_text": null
     },
-    "amountRaised": 102264.0,
+    "amountRaised": 102284.0,
     "amountPledged": 25000.0,
     "alternativeFundUse": "If the campaign target is not met we will continue to raise funds from other sources. These will be used to further the aims above. We are confident that all funds will be able to be spent to further these aims, even if specific activities are changed or adapted.\n\nAll activities are scalable, so any additional income will also be used to further these aims.",
     "aims": [
